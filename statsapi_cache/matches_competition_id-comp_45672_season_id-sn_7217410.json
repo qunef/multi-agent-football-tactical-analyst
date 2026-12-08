@@ -1,0 +1,970 @@
+{
+  "data": [
+    {
+      "id": "mt_408201957",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-24T09:00:00.000Z",
+      "home_team": {
+        "id": "tm_420944",
+        "name": "Arema FC"
+      },
+      "away_team": {
+        "id": "tm_6131836",
+        "name": "Semen Padang FC"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_29665093",
+        "name": "Ze Gomes"
+      },
+      "away_manager": {
+        "id": "mgr_29668363",
+        "name": "Eduardo Almeida"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_013513008",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-24T09:00:00.000Z",
+      "home_team": {
+        "id": "tm_7216204",
+        "name": "Persib Bandung"
+      },
+      "away_team": {
+        "id": "tm_1550550",
+        "name": "Persis Solo"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 3,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84552530",
+        "name": "Bojan Hodak"
+      },
+      "away_manager": {
+        "id": "mgr_45769558",
+        "name": "Kim Swee Ong"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_584984556",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-24T09:00:00.000Z",
+      "home_team": {
+        "id": "tm_8454677",
+        "name": "Madura United FC"
+      },
+      "away_team": {
+        "id": "tm_5127947",
+        "name": "PSS Sleman"
+      },
+      "score": {
+        "home": 0,
+        "away": 3,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 3
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_13054845",
+        "name": "Angel Alfredo Vera"
+      },
+      "away_manager": {
+        "id": "mgr_13009333",
+        "name": "Pieter Huistra"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_745645765",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-24T09:00:00.000Z",
+      "home_team": {
+        "id": "tm_2091290",
+        "name": "PSIS Semarang"
+      },
+      "away_team": {
+        "id": "tm_9616483",
+        "name": "PS Barito Putera"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_08493272",
+        "name": "Muhammad Ridwan"
+      },
+      "away_manager": {
+        "id": "mgr_08492278",
+        "name": "Vitor Tinoco"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_361462551",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-23T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_0119227",
+        "name": "PSM Makassar"
+      },
+      "away_team": {
+        "id": "tm_6131509",
+        "name": "Persita Tangerang"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84599569",
+        "name": "Bernardo Tavares"
+      },
+      "away_manager": {
+        "id": "mgr_29668391",
+        "name": "Fábio Lefundes"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_972374000",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-23T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_4592514",
+        "name": "Persija Jakarta"
+      },
+      "away_team": {
+        "id": "tm_8838764",
+        "name": "Malut United FC"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_72905222",
+        "name": "Ricky Nelson"
+      },
+      "away_manager": {
+        "id": "mgr_96123223",
+        "name": "Imran Nahumarury"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_257157222",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-23T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_7245027",
+        "name": "Persebaya Surabaya"
+      },
+      "away_team": {
+        "id": "tm_7216263",
+        "name": "Bali United FC"
+      },
+      "score": {
+        "home": 1,
+        "away": 3,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 3
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_08423081",
+        "name": "Paul Munster"
+      },
+      "away_manager": {
+        "id": "mgr_57284147",
+        "name": "Stefano Cugurra"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_408208440",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-23T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_2866707",
+        "name": "Dewa United FC"
+      },
+      "away_team": {
+        "id": "tm_2668375",
+        "name": "PSBS Biak"
+      },
+      "score": {
+        "home": 4,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 4,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_61326119",
+        "name": "Jan Olde Riekerink"
+      },
+      "away_manager": {
+        "id": "mgr_29658233",
+        "name": "Emral Abus"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_629025883",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-23T08:30:00.000Z",
+      "home_team": {
+        "id": "tm_6225442",
+        "name": "Persik Kediri"
+      },
+      "away_team": {
+        "id": "tm_4654899",
+        "name": "Borneo FC Samarinda"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84556785",
+        "name": "Divaldo Alves"
+      },
+      "away_manager": {
+        "id": "mgr_57228222",
+        "name": "Joaquin Gomez"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_629029664",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-18T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_4654899",
+        "name": "Borneo FC Samarinda"
+      },
+      "away_team": {
+        "id": "tm_7245027",
+        "name": "Persebaya Surabaya"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_57228222",
+        "name": "Joaquin Gomez"
+      },
+      "away_manager": {
+        "id": "mgr_08423081",
+        "name": "Paul Munster"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_013519771",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-18T08:30:00.000Z",
+      "home_team": {
+        "id": "tm_6131836",
+        "name": "Semen Padang FC"
+      },
+      "away_team": {
+        "id": "tm_6225442",
+        "name": "Persik Kediri"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_29668363",
+        "name": "Eduardo Almeida"
+      },
+      "away_manager": {
+        "id": "mgr_84556785",
+        "name": "Divaldo Alves"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_830730880",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-18T06:30:00.000Z",
+      "home_team": {
+        "id": "tm_2668375",
+        "name": "PSBS Biak"
+      },
+      "away_team": {
+        "id": "tm_420944",
+        "name": "Arema FC"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_29658233",
+        "name": "Emral Abus"
+      },
+      "away_manager": {
+        "id": "mgr_29665093",
+        "name": "Ze Gomes"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_584983678",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-17T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_5127947",
+        "name": "PSS Sleman"
+      },
+      "away_team": {
+        "id": "tm_4592514",
+        "name": "Persija Jakarta"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_13009333",
+        "name": "Pieter Huistra"
+      },
+      "away_manager": {
+        "id": "mgr_72905222",
+        "name": "Ricky Nelson"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_830730875",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-17T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_1550550",
+        "name": "Persis Solo"
+      },
+      "away_team": {
+        "id": "tm_2866707",
+        "name": "Dewa United FC"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_45769558",
+        "name": "Kim Swee Ong"
+      },
+      "away_manager": {
+        "id": "mgr_61326119",
+        "name": "Jan Olde Riekerink"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_584983667",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-17T08:30:00.000Z",
+      "home_team": {
+        "id": "tm_7216263",
+        "name": "Bali United FC"
+      },
+      "away_team": {
+        "id": "tm_8454677",
+        "name": "Madura United FC"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_57284147",
+        "name": "Stefano Cugurra"
+      },
+      "away_manager": {
+        "id": "mgr_13054845",
+        "name": "Angel Alfredo Vera"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_196896187",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-17T08:30:00.000Z",
+      "home_team": {
+        "id": "tm_9616483",
+        "name": "PS Barito Putera"
+      },
+      "away_team": {
+        "id": "tm_0119227",
+        "name": "PSM Makassar"
+      },
+      "score": {
+        "home": 1,
+        "away": 4,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 4
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_08492278",
+        "name": "Vitor Tinoco"
+      },
+      "away_manager": {
+        "id": "mgr_84599569",
+        "name": "Bernardo Tavares"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_629041549",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-16T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_8838764",
+        "name": "Malut United FC"
+      },
+      "away_team": {
+        "id": "tm_2091290",
+        "name": "PSIS Semarang"
+      },
+      "score": {
+        "home": 5,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 5,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_96123223",
+        "name": "Imran Nahumarury"
+      },
+      "away_manager": {
+        "id": "mgr_08493272",
+        "name": "Muhammad Ridwan"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_361461338",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-16T08:30:00.000Z",
+      "home_team": {
+        "id": "tm_6131509",
+        "name": "Persita Tangerang"
+      },
+      "away_team": {
+        "id": "tm_7216204",
+        "name": "Persib Bandung"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_29668391",
+        "name": "Fábio Lefundes"
+      },
+      "away_manager": {
+        "id": "mgr_84552530",
+        "name": "Bojan Hodak"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_972372939",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 32,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-11T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_7245027",
+        "name": "Persebaya Surabaya"
+      },
+      "away_team": {
+        "id": "tm_6131836",
+        "name": "Semen Padang FC"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_08423081",
+        "name": "Paul Munster"
+      },
+      "away_manager": {
+        "id": "mgr_29668363",
+        "name": "Eduardo Almeida"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_745640116",
+      "competition_id": "comp_45672",
+      "season_id": "sn_7217410",
+      "matchday": 32,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2025-05-11T08:30:00.000Z",
+      "home_team": {
+        "id": "tm_420944",
+        "name": "Arema FC"
+      },
+      "away_team": {
+        "id": "tm_6225442",
+        "name": "Persik Kediri"
+      },
+      "score": {
+        "home": 0,
+        "away": 3,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 3
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_29665093",
+        "name": "Ze Gomes"
+      },
+      "away_manager": {
+        "id": "mgr_84556785",
+        "name": "Divaldo Alves"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "per_page": 20,
+    "total": 306,
+    "total_pages": 16
+  }
+}

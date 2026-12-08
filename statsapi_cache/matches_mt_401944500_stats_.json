@@ -1,0 +1,628 @@
+{
+  "data": {
+    "match_id": "mt_401944500",
+    "overview": {
+      "ball_possession": {
+        "all": {
+          "home": 65,
+          "away": 35
+        },
+        "first_half": {
+          "home": 65,
+          "away": 35
+        },
+        "second_half": {
+          "home": 68,
+          "away": 32
+        }
+      },
+      "expected_goals": {
+        "all": {
+          "home": 2.29,
+          "away": 0.22
+        },
+        "first_half": {
+          "home": 0.19,
+          "away": 0
+        },
+        "second_half": {
+          "home": 1.06,
+          "away": 0
+        }
+      },
+      "big_chances": {
+        "all": {
+          "home": 4,
+          "away": 0
+        },
+        "first_half": {
+          "home": 0,
+          "away": 0
+        },
+        "second_half": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "total_shots": {
+        "all": {
+          "home": 20,
+          "away": 2
+        },
+        "first_half": {
+          "home": 3,
+          "away": 0
+        },
+        "second_half": {
+          "home": 12,
+          "away": 0
+        }
+      },
+      "shots_on_target": {
+        "all": {
+          "home": 12,
+          "away": 0
+        },
+        "first_half": {
+          "home": 2,
+          "away": 0
+        },
+        "second_half": {
+          "home": 8,
+          "away": 0
+        }
+      },
+      "goalkeeper_saves": {
+        "all": {
+          "home": 0,
+          "away": 11
+        },
+        "first_half": {
+          "home": 0,
+          "away": 2
+        },
+        "second_half": {
+          "home": 0,
+          "away": 8
+        }
+      },
+      "corner_kicks": {
+        "all": {
+          "home": 9,
+          "away": 4
+        },
+        "first_half": {
+          "home": 2,
+          "away": 0
+        },
+        "second_half": {
+          "home": 7,
+          "away": 1
+        }
+      },
+      "fouls": {
+        "all": {
+          "home": 21,
+          "away": 25
+        },
+        "first_half": {
+          "home": 7,
+          "away": 9
+        },
+        "second_half": {
+          "home": 6,
+          "away": 10
+        }
+      },
+      "yellow_cards": {
+        "all": {
+          "home": 0,
+          "away": 6
+        },
+        "first_half": {
+          "home": 0,
+          "away": 1
+        },
+        "second_half": {
+          "home": 0,
+          "away": 4
+        }
+      },
+      "red_cards": {
+        "all": {
+          "home": 0,
+          "away": 1
+        },
+        "first_half": {
+          "home": 0,
+          "away": 0
+        },
+        "second_half": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "passes": {
+        "all": {
+          "home": 853,
+          "away": 464
+        },
+        "first_half": {
+          "home": 348,
+          "away": 196
+        },
+        "second_half": {
+          "home": 299,
+          "away": 141
+        }
+      },
+      "accurate_passes": {
+        "all": {
+          "home": 763,
+          "away": 357
+        },
+        "first_half": {
+          "home": 313,
+          "away": 155
+        },
+        "second_half": {
+          "home": 270,
+          "away": 113
+        }
+      },
+      "tackles": {
+        "all": {
+          "home": 17,
+          "away": 18
+        },
+        "first_half": {
+          "home": 7,
+          "away": 8
+        },
+        "second_half": {
+          "home": 7,
+          "away": 6
+        }
+      },
+      "free_kicks": {
+        "all": {
+          "home": 25,
+          "away": 21
+        },
+        "first_half": {
+          "home": 9,
+          "away": 7
+        },
+        "second_half": {
+          "home": 10,
+          "away": 6
+        }
+      }
+    },
+    "shots": {
+      "total_shots": {
+        "all": {
+          "home": 20,
+          "away": 2
+        },
+        "first_half": {
+          "home": 3,
+          "away": 0
+        },
+        "second_half": {
+          "home": 12,
+          "away": 0
+        }
+      },
+      "shots_on_target": {
+        "all": {
+          "home": 12,
+          "away": 0
+        },
+        "first_half": {
+          "home": 2,
+          "away": 0
+        },
+        "second_half": {
+          "home": 8,
+          "away": 0
+        }
+      },
+      "shots_off_target": {
+        "all": {
+          "home": 5,
+          "away": 1
+        },
+        "first_half": {
+          "home": 1,
+          "away": 0
+        },
+        "second_half": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "blocked_shots": {
+        "all": {
+          "home": 3,
+          "away": 1
+        },
+        "first_half": {
+          "home": 0,
+          "away": 0
+        },
+        "second_half": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "shots_inside_box": {
+        "all": {
+          "home": 9,
+          "away": 1
+        },
+        "first_half": {
+          "home": 1,
+          "away": 0
+        },
+        "second_half": {
+          "home": 5,
+          "away": 0
+        }
+      },
+      "shots_outside_box": {
+        "all": {
+          "home": 11,
+          "away": 1
+        },
+        "first_half": {
+          "home": 2,
+          "away": 0
+        },
+        "second_half": {
+          "home": 7,
+          "away": 0
+        }
+      },
+      "hit_woodwork": {
+        "all": {
+          "home": 0,
+          "away": 0
+        },
+        "first_half": {
+          "home": 0,
+          "away": 0
+        },
+        "second_half": {
+          "home": 0,
+          "away": 0
+        }
+      }
+    },
+    "attack": {
+      "big_chances_missed": {
+        "all": {
+          "home": 3,
+          "away": 0
+        },
+        "first_half": {
+          "home": 0,
+          "away": 0
+        },
+        "second_half": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "touches_in_penalty_area": {
+        "all": {
+          "home": 32,
+          "away": 8
+        },
+        "first_half": null,
+        "second_half": null
+      },
+      "fouled_in_final_third": {
+        "all": {
+          "home": 3,
+          "away": 0
+        },
+        "first_half": {
+          "home": 0,
+          "away": 0
+        },
+        "second_half": {
+          "home": 3,
+          "away": 0
+        }
+      },
+      "offsides": {
+        "all": {
+          "home": 4,
+          "away": 1
+        },
+        "first_half": {
+          "home": 2,
+          "away": 1
+        },
+        "second_half": {
+          "home": 0,
+          "away": 0
+        }
+      }
+    },
+    "passes": {
+      "accurate_passes": {
+        "all": {
+          "home": 763,
+          "away": 357
+        },
+        "first_half": {
+          "home": 313,
+          "away": 155
+        },
+        "second_half": {
+          "home": 270,
+          "away": 113
+        }
+      },
+      "throw_ins": {
+        "all": {
+          "home": 19,
+          "away": 22
+        },
+        "first_half": {
+          "home": 9,
+          "away": 9
+        },
+        "second_half": {
+          "home": 7,
+          "away": 6
+        }
+      },
+      "accurate_crosses": {
+        "all": {
+          "home": 5,
+          "away": 1
+        },
+        "first_half": {
+          "home": 1,
+          "away": 0
+        },
+        "second_half": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "accurate_long_balls": {
+        "all": {
+          "home": 23,
+          "away": 25
+        },
+        "first_half": {
+          "home": 10,
+          "away": 7
+        },
+        "second_half": {
+          "home": 8,
+          "away": 6
+        }
+      },
+      "final_third_entries": {
+        "all": {
+          "home": 87,
+          "away": 55
+        },
+        "first_half": {
+          "home": 33,
+          "away": 18
+        },
+        "second_half": {
+          "home": 28,
+          "away": 12
+        }
+      }
+    },
+    "duels": {
+      "duels_won_percentage": {
+        "all": {
+          "home": 52,
+          "away": 48
+        },
+        "first_half": {
+          "home": 50,
+          "away": 50
+        },
+        "second_half": {
+          "home": 59,
+          "away": 41
+        }
+      },
+      "dispossessed": {
+        "all": {
+          "home": 7,
+          "away": 12
+        },
+        "first_half": {
+          "home": 4,
+          "away": 5
+        },
+        "second_half": {
+          "home": 2,
+          "away": 5
+        }
+      },
+      "dribbles_percentage": {
+        "all": {
+          "home": 14,
+          "away": 9
+        },
+        "first_half": {
+          "home": 8,
+          "away": 5
+        },
+        "second_half": {
+          "home": 4,
+          "away": 0
+        }
+      },
+      "ground_duels_percentage": {
+        "all": {
+          "home": 51,
+          "away": 48
+        },
+        "first_half": {
+          "home": 23,
+          "away": 20
+        },
+        "second_half": {
+          "home": 18,
+          "away": 12
+        }
+      },
+      "aerial_duels_percentage": {
+        "all": {
+          "home": 13,
+          "away": 12
+        },
+        "first_half": {
+          "home": 2,
+          "away": 5
+        },
+        "second_half": {
+          "home": 5,
+          "away": 4
+        }
+      }
+    },
+    "defending": {
+      "tackles": {
+        "all": {
+          "home": 17,
+          "away": 18
+        },
+        "first_half": {
+          "home": 7,
+          "away": 8
+        },
+        "second_half": {
+          "home": 7,
+          "away": 6
+        }
+      },
+      "tackles_won_percentage": {
+        "all": {
+          "home": 12,
+          "away": 14
+        },
+        "first_half": {
+          "home": 6,
+          "away": 6
+        },
+        "second_half": {
+          "home": 4,
+          "away": 4
+        }
+      },
+      "interceptions": {
+        "all": {
+          "home": 11,
+          "away": 15
+        },
+        "first_half": {
+          "home": 5,
+          "away": 5
+        },
+        "second_half": {
+          "home": 4,
+          "away": 7
+        }
+      },
+      "clearances": {
+        "all": {
+          "home": 23,
+          "away": 24
+        },
+        "first_half": {
+          "home": 5,
+          "away": 4
+        },
+        "second_half": {
+          "home": 6,
+          "away": 12
+        }
+      },
+      "ball_recoveries": {
+        "all": {
+          "home": 61,
+          "away": 56
+        },
+        "first_half": {
+          "home": 24,
+          "away": 24
+        },
+        "second_half": {
+          "home": 22,
+          "away": 22
+        }
+      }
+    },
+    "goalkeeping": {
+      "saves": {
+        "all": {
+          "home": 0,
+          "away": 11
+        },
+        "first_half": {
+          "home": 0,
+          "away": 2
+        },
+        "second_half": {
+          "home": 0,
+          "away": 8
+        }
+      },
+      "goal_kicks": {
+        "all": {
+          "home": 5,
+          "away": 11
+        },
+        "first_half": {
+          "home": 1,
+          "away": 2
+        },
+        "second_half": {
+          "home": 1,
+          "away": 5
+        }
+      },
+      "goals_prevented": {
+        "all": {
+          "home": 0,
+          "away": 2.03
+        },
+        "first_half": null,
+        "second_half": null
+      },
+      "high_claims": {
+        "all": {
+          "home": 1,
+          "away": 1
+        },
+        "first_half": null,
+        "second_half": null
+      }
+    },
+    "np_expected_goals": {
+      "all": {
+        "home": 2.28,
+        "away": 0.22
+      },
+      "first_half": null,
+      "second_half": null
+    }
+  },
+  "meta": {
+    "detailed_stats": "available"
+  }
+}

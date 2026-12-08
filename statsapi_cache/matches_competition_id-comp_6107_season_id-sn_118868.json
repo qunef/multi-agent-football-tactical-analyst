@@ -1,0 +1,1012 @@
+{
+  "data": [
+    {
+      "id": "mt_401944500",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 29,
+      "stage": "playoff",
+      "stage_name": "final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-19T19:00:00.000Z",
+      "home_team": {
+        "id": "tm_86522",
+        "name": "Spain"
+      },
+      "away_team": {
+        "id": "tm_70599",
+        "name": "Argentina"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "final_score": {
+          "home": 1,
+          "away": 0
+        },
+        "regulation": {
+          "home": 0,
+          "away": 0
+        },
+        "after_extra_time": {
+          "home": 1,
+          "away": 0
+        },
+        "penalty_shootout": null,
+        "went_to_extra_time": true,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_2776733",
+        "name": "Luis De La Fuente"
+      },
+      "away_manager": {
+        "id": "mgr_84595626",
+        "name": "Lionel Scaloni"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_583655786",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 50,
+      "stage": "playoff",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-18T21:00:00.000Z",
+      "home_team": {
+        "id": "tm_28952",
+        "name": "France"
+      },
+      "away_team": {
+        "id": "tm_53273",
+        "name": "England"
+      },
+      "score": {
+        "home": 4,
+        "away": 6,
+        "final_score": null,
+        "regulation": {
+          "home": 4,
+          "away": 6
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_4557129",
+        "name": "Didier Deschamps"
+      },
+      "away_manager": {
+        "id": "mgr_61325896",
+        "name": "Thomas Tuchel"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_625866112",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 28,
+      "stage": "playoff",
+      "stage_name": "semi_final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-15T19:00:00.000Z",
+      "home_team": {
+        "id": "tm_53273",
+        "name": "England"
+      },
+      "away_team": {
+        "id": "tm_70599",
+        "name": "Argentina"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_61325896",
+        "name": "Thomas Tuchel"
+      },
+      "away_manager": {
+        "id": "mgr_84595626",
+        "name": "Lionel Scaloni"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_836288430",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 28,
+      "stage": "playoff",
+      "stage_name": "semi_final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-14T19:00:00.000Z",
+      "home_team": {
+        "id": "tm_28952",
+        "name": "France"
+      },
+      "away_team": {
+        "id": "tm_86522",
+        "name": "Spain"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_4557129",
+        "name": "Didier Deschamps"
+      },
+      "away_manager": {
+        "id": "mgr_2776733",
+        "name": "Luis De La Fuente"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_401944566",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 27,
+      "stage": "playoff",
+      "stage_name": "quarter_final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-12T01:00:00.000Z",
+      "home_team": {
+        "id": "tm_70599",
+        "name": "Argentina"
+      },
+      "away_team": {
+        "id": "tm_70912",
+        "name": "Switzerland"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "final_score": {
+          "home": 3,
+          "away": 1
+        },
+        "regulation": {
+          "home": 1,
+          "away": 1
+        },
+        "after_extra_time": {
+          "home": 3,
+          "away": 1
+        },
+        "penalty_shootout": null,
+        "went_to_extra_time": true,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84595626",
+        "name": "Lionel Scaloni"
+      },
+      "away_manager": {
+        "id": "mgr_0881423",
+        "name": "Murat Yakin"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_362533071",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 27,
+      "stage": "playoff",
+      "stage_name": "quarter_final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-11T21:00:00.000Z",
+      "home_team": {
+        "id": "tm_41500",
+        "name": "Norway"
+      },
+      "away_team": {
+        "id": "tm_53273",
+        "name": "England"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "final_score": {
+          "home": 1,
+          "away": 2
+        },
+        "regulation": {
+          "home": 1,
+          "away": 1
+        },
+        "after_extra_time": {
+          "home": 1,
+          "away": 2
+        },
+        "penalty_shootout": null,
+        "went_to_extra_time": true,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_990327",
+        "name": "Ståle Solbakken"
+      },
+      "away_manager": {
+        "id": "mgr_61325896",
+        "name": "Thomas Tuchel"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_019700887",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 27,
+      "stage": "playoff",
+      "stage_name": "quarter_final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-10T19:00:00.000Z",
+      "home_team": {
+        "id": "tm_86522",
+        "name": "Spain"
+      },
+      "away_team": {
+        "id": "tm_32860",
+        "name": "Belgium"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_2776733",
+        "name": "Luis De La Fuente"
+      },
+      "away_manager": {
+        "id": "mgr_771619",
+        "name": "Rudi Garcia"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_625866143",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 27,
+      "stage": "playoff",
+      "stage_name": "quarter_final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-09T20:00:00.000Z",
+      "home_team": {
+        "id": "tm_28952",
+        "name": "France"
+      },
+      "away_team": {
+        "id": "tm_86588",
+        "name": "Morocco"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_4557129",
+        "name": "Didier Deschamps"
+      },
+      "away_manager": {
+        "id": "mgr_61358651",
+        "name": "Mohamed Ouahbi"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_258322938",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 5,
+      "stage": "playoff",
+      "stage_name": "round_of_16",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-07T20:00:00.000Z",
+      "home_team": {
+        "id": "tm_70912",
+        "name": "Switzerland"
+      },
+      "away_team": {
+        "id": "tm_17606",
+        "name": "Colombia"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "final_score": {
+          "home": 4,
+          "away": 3
+        },
+        "regulation": {
+          "home": 0,
+          "away": 0
+        },
+        "after_extra_time": {
+          "home": 0,
+          "away": 0
+        },
+        "penalty_shootout": {
+          "home": 4,
+          "away": 3
+        },
+        "went_to_extra_time": true,
+        "went_to_penalties": true,
+        "winner": "home"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_0881423",
+        "name": "Murat Yakin"
+      },
+      "away_manager": {
+        "id": "mgr_96116940",
+        "name": "Nestor Lorenzo"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_583655765",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 5,
+      "stage": "playoff",
+      "stage_name": "round_of_16",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-07T16:00:00.000Z",
+      "home_team": {
+        "id": "tm_70599",
+        "name": "Argentina"
+      },
+      "away_team": {
+        "id": "tm_86566",
+        "name": "Egypt"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 3,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84595626",
+        "name": "Lionel Scaloni"
+      },
+      "away_manager": {
+        "id": "mgr_72933664",
+        "name": "Hossam Hassan"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_974099669",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 5,
+      "stage": "playoff",
+      "stage_name": "round_of_16",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-07T00:00:00.000Z",
+      "home_team": {
+        "id": "tm_09410",
+        "name": "USA"
+      },
+      "away_team": {
+        "id": "tm_32860",
+        "name": "Belgium"
+      },
+      "score": {
+        "home": 1,
+        "away": 4,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 4
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": false,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_38126",
+        "name": "Mauricio Pochettino"
+      },
+      "away_manager": {
+        "id": "mgr_771619",
+        "name": "Rudi Garcia"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_197411346",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 5,
+      "stage": "playoff",
+      "stage_name": "round_of_16",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-06T19:00:00.000Z",
+      "home_team": {
+        "id": "tm_09479",
+        "name": "Portugal"
+      },
+      "away_team": {
+        "id": "tm_86522",
+        "name": "Spain"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_838686",
+        "name": "Roberto Martínez"
+      },
+      "away_manager": {
+        "id": "mgr_2776733",
+        "name": "Luis De La Fuente"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_362533068",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 5,
+      "stage": "playoff",
+      "stage_name": "round_of_16",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-06T01:00:00.000Z",
+      "home_team": {
+        "id": "tm_28735",
+        "name": "Mexico"
+      },
+      "away_team": {
+        "id": "tm_53273",
+        "name": "England"
+      },
+      "score": {
+        "home": 2,
+        "away": 3,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 3
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": false,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_08413818",
+        "name": "Javier Aguirre"
+      },
+      "away_manager": {
+        "id": "mgr_61325896",
+        "name": "Thomas Tuchel"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_625866124",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 5,
+      "stage": "playoff",
+      "stage_name": "round_of_16",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-05T20:00:00.000Z",
+      "home_team": {
+        "id": "tm_86500",
+        "name": "Brazil"
+      },
+      "away_team": {
+        "id": "tm_41500",
+        "name": "Norway"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_449849",
+        "name": "Carlo Ancelotti"
+      },
+      "away_manager": {
+        "id": "mgr_990327",
+        "name": "Ståle Solbakken"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_197411398",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 5,
+      "stage": "playoff",
+      "stage_name": "round_of_16",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-04T21:00:00.000Z",
+      "home_team": {
+        "id": "tm_70522",
+        "name": "Paraguay"
+      },
+      "away_team": {
+        "id": "tm_28952",
+        "name": "France"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_661109",
+        "name": "Gustavo Alfaro"
+      },
+      "away_manager": {
+        "id": "mgr_4557129",
+        "name": "Didier Deschamps"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_740177240",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 5,
+      "stage": "playoff",
+      "stage_name": "round_of_16",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-04T17:00:00.000Z",
+      "home_team": {
+        "id": "tm_94140",
+        "name": "Canada"
+      },
+      "away_team": {
+        "id": "tm_86588",
+        "name": "Morocco"
+      },
+      "score": {
+        "home": 0,
+        "away": 3,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 3
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84530323",
+        "name": "Jesse Marsch"
+      },
+      "away_manager": {
+        "id": "mgr_61358651",
+        "name": "Mohamed Ouahbi"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_258322952",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 6,
+      "stage": "playoff",
+      "stage_name": "round_of_32",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-04T01:30:00.000Z",
+      "home_team": {
+        "id": "tm_17606",
+        "name": "Colombia"
+      },
+      "away_team": {
+        "id": "tm_09452",
+        "name": "Ghana"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_96116940",
+        "name": "Nestor Lorenzo"
+      },
+      "away_manager": {
+        "id": "mgr_661919",
+        "name": "Carlos Queiroz"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_740177225",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 6,
+      "stage": "playoff",
+      "stage_name": "round_of_32",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-03T22:00:00.000Z",
+      "home_team": {
+        "id": "tm_70599",
+        "name": "Argentina"
+      },
+      "away_team": {
+        "id": "tm_53237",
+        "name": "Cape Verde"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "final_score": {
+          "home": 3,
+          "away": 2
+        },
+        "regulation": {
+          "home": 1,
+          "away": 1
+        },
+        "after_extra_time": {
+          "home": 3,
+          "away": 2
+        },
+        "penalty_shootout": null,
+        "went_to_extra_time": true,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84595626",
+        "name": "Lionel Scaloni"
+      },
+      "away_manager": {
+        "id": "mgr_13003063",
+        "name": "Bubista"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_836288496",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 6,
+      "stage": "playoff",
+      "stage_name": "round_of_32",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-03T18:00:00.000Z",
+      "home_team": {
+        "id": "tm_28661",
+        "name": "Australia"
+      },
+      "away_team": {
+        "id": "tm_86566",
+        "name": "Egypt"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "final_score": {
+          "home": 3,
+          "away": 5
+        },
+        "regulation": {
+          "home": 1,
+          "away": 1
+        },
+        "after_extra_time": {
+          "home": 1,
+          "away": 1
+        },
+        "penalty_shootout": {
+          "home": 2,
+          "away": 4
+        },
+        "went_to_extra_time": true,
+        "went_to_penalties": true,
+        "winner": "away"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_4228",
+        "name": "Tony Popovic"
+      },
+      "away_manager": {
+        "id": "mgr_72933664",
+        "name": "Hossam Hassan"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_740177236",
+      "competition_id": "comp_6107",
+      "season_id": "sn_118868",
+      "matchday": 6,
+      "stage": "playoff",
+      "stage_name": "round_of_32",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-07-03T03:00:00.000Z",
+      "home_team": {
+        "id": "tm_70912",
+        "name": "Switzerland"
+      },
+      "away_team": {
+        "id": "tm_28025",
+        "name": "Algeria"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": true,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_0881423",
+        "name": "Murat Yakin"
+      },
+      "away_manager": {
+        "id": "mgr_882020",
+        "name": "Vladimir Petković"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "per_page": 20,
+    "total": 104,
+    "total_pages": 6
+  }
+}

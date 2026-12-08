@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "id": "sn_0891920",
+      "name": "Super League 26/27",
+      "year": "26/27",
+      "start_year": 2026,
+      "end_year": 2027,
+      "is_current": true
+    },
+    {
+      "id": "sn_1391899",
+      "name": "Indonesia Super League 25/26",
+      "year": "25/26",
+      "start_year": 2025,
+      "end_year": 2026,
+      "is_current": false
+    },
+    {
+      "id": "sn_7217410",
+      "name": "Liga 1 24/25",
+      "year": "24/25",
+      "start_year": 2024,
+      "end_year": 2025,
+      "is_current": false
+    },
+    {
+      "id": "sn_771139",
+      "name": "Liga 1 23/24",
+      "year": "23/24",
+      "start_year": 2023,
+      "end_year": 2024,
+      "is_current": false
+    },
+    {
+      "id": "sn_709666",
+      "name": "Liga 1 22/23",
+      "year": "22/23",
+      "start_year": 2022,
+      "end_year": 2023,
+      "is_current": false
+    },
+    {
+      "id": "sn_807585",
+      "name": "Liga 1 21/22",
+      "year": "21/22",
+      "start_year": 2021,
+      "end_year": 2022,
+      "is_current": false
+    }
+  ]
+}

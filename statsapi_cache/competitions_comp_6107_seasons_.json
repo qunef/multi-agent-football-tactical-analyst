@@ -1,0 +1,68 @@
+{
+  "data": [
+    {
+      "id": "sn_118868",
+      "name": "World Cup 2026",
+      "year": "2026",
+      "start_year": 2026,
+      "end_year": 2026,
+      "is_current": true
+    },
+    {
+      "id": "sn_326766",
+      "name": "World Cup 2022",
+      "year": "2022",
+      "start_year": 2022,
+      "end_year": 2022,
+      "is_current": false
+    },
+    {
+      "id": "sn_624440",
+      "name": "World Cup 2018",
+      "year": "2018",
+      "start_year": 2018,
+      "end_year": 2018,
+      "is_current": false
+    },
+    {
+      "id": "sn_844385",
+      "name": "World Cup 2014",
+      "year": "2014",
+      "start_year": 2014,
+      "end_year": 2014,
+      "is_current": false
+    },
+    {
+      "id": "sn_64936",
+      "name": "World Cup 2002",
+      "year": "2002",
+      "start_year": 2002,
+      "end_year": 2002,
+      "is_current": false
+    },
+    {
+      "id": "sn_20655",
+      "name": "World Cup 2010",
+      "year": "2010",
+      "start_year": 2010,
+      "end_year": 2010,
+      "is_current": false
+    },
+    {
+      "id": "sn_29792",
+      "name": "World Cup 1998",
+      "year": "1998",
+      "start_year": 1998,
+      "end_year": 1998,
+      "is_current": false
+    },
+    {
+      "id": "sn_6107",
+      "name": "World Cup 2006",
+      "year": "2006",
+      "start_year": 2006,
+      "end_year": 2006,
+      "is_current": false
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "data": [
+    {
+      "id": "sn_3020530",
+      "name": "AFC Champions League Elite 26/27",
+      "year": "26/27",
+      "start_year": 2026,
+      "end_year": 2027,
+      "is_current": true
+    },
+    {
+      "id": "sn_1397677",
+      "name": "AFC Champions League Elite 25/26",
+      "year": "25/26",
+      "start_year": 2025,
+      "end_year": 2026,
+      "is_current": false
+    },
+    {
+      "id": "sn_4597162",
+      "name": "AFC Champions League Elite 24/25",
+      "year": "24/25",
+      "start_year": 2024,
+      "end_year": 2025,
+      "is_current": false
+    },
+    {
+      "id": "sn_223329",
+      "name": "AFC Champions League 23/24",
+      "year": "23/24",
+      "start_year": 2023,
+      "end_year": 2024,
+      "is_current": false
+    },
+    {
+      "id": "sn_320886",
+      "name": "AFC Champions League 2022",
+      "year": "2022",
+      "start_year": 2022,
+      "end_year": 2022,
+      "is_current": false
+    },
+    {
+      "id": "sn_165630",
+      "name": "AFC Champions League 2021",
+      "year": "2021",
+      "start_year": 2021,
+      "end_year": 2021,
+      "is_current": false
+    },
+    {
+      "id": "sn_526345",
+      "name": "AFC Champions League 2020",
+      "year": "2020",
+      "start_year": 2020,
+      "end_year": 2020,
+      "is_current": false
+    },
+    {
+      "id": "sn_203636",
+      "name": "AFC Champions League 2019",
+      "year": "2019",
+      "start_year": 2019,
+      "end_year": 2019,
+      "is_current": false
+    },
+    {
+      "id": "sn_839608",
+      "name": "AFC Champions League 2018",
+      "year": "2018",
+      "start_year": 2018,
+      "end_year": 2018,
+      "is_current": false
+    },
+    {
+      "id": "sn_575238",
+      "name": "AFC Champions League 2017",
+      "year": "2017",
+      "start_year": 2017,
+      "end_year": 2017,
+      "is_current": false
+    },
+    {
+      "id": "sn_451542",
+      "name": "AFC Champions League 2016",
+      "year": "2016",
+      "start_year": 2016,
+      "end_year": 2016,
+      "is_current": false
+    },
+    {
+      "id": "sn_308042",
+      "name": "AFC Champions League 2015",
+      "year": "2015",
+      "start_year": 2015,
+      "end_year": 2015,
+      "is_current": false
+    }
+  ]
+}

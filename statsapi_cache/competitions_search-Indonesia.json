@@ -1,0 +1,24 @@
+{
+  "data": [
+    {
+      "id": "comp_45672",
+      "name": "Indonesia Liga 1",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "subdivision_code": null,
+      "confederation": null,
+      "type": "league",
+      "has_team_stats": true,
+      "has_player_stats": true,
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "per_page": 20,
+    "total": 1,
+    "total_pages": 1
+  }
+}

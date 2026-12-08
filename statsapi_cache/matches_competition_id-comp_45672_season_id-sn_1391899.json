@@ -1,0 +1,964 @@
+{
+  "data": [
+    {
+      "id": "mt_838660508",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-23T09:00:00.000Z",
+      "home_team": {
+        "id": "tm_7245027",
+        "name": "Persebaya Surabaya"
+      },
+      "away_team": {
+        "id": "tm_6225442",
+        "name": "Persik Kediri"
+      },
+      "score": {
+        "home": 5,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 5,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84599569",
+        "name": "Bernardo Tavares"
+      },
+      "away_manager": {
+        "id": "mgr_30848156",
+        "name": "Marcos Reina"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_626559395",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-23T09:00:00.000Z",
+      "home_team": {
+        "id": "tm_4592514",
+        "name": "Persija Jakarta"
+      },
+      "away_team": {
+        "id": "tm_6131836",
+        "name": "Semen Padang FC"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 3,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_96117160",
+        "name": "Maurício Ferreira de Souza"
+      },
+      "away_manager": {
+        "id": "mgr_96123223",
+        "name": "Imran Nahumarury"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_010993434",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-23T09:00:00.000Z",
+      "home_team": {
+        "id": "tm_7216204",
+        "name": "Persib Bandung"
+      },
+      "away_team": {
+        "id": "tm_8336995",
+        "name": "Persijap Jepara"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84552530",
+        "name": "Bojan Hodak"
+      },
+      "away_manager": {
+        "id": "mgr_96182467",
+        "name": "Mario Lemos"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_252887679",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-23T09:00:00.000Z",
+      "home_team": {
+        "id": "tm_6131509",
+        "name": "Persita Tangerang"
+      },
+      "away_team": {
+        "id": "tm_1550550",
+        "name": "Persis Solo"
+      },
+      "score": {
+        "home": 1,
+        "away": 3,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 3
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_13006440",
+        "name": "Carlos Peña"
+      },
+      "away_manager": {
+        "id": "mgr_84598325",
+        "name": "Milomir Seslija"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_191776064",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-23T09:00:00.000Z",
+      "home_team": {
+        "id": "tm_4654899",
+        "name": "Borneo FC Samarinda"
+      },
+      "away_team": {
+        "id": "tm_8838764",
+        "name": "Malut United FC"
+      },
+      "score": {
+        "home": 7,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 7,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_29668391",
+        "name": "Fábio Lefundes"
+      },
+      "away_manager": {
+        "id": "mgr_61390520",
+        "name": "Hendri Susilo"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_363221882",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-23T09:00:00.000Z",
+      "home_team": {
+        "id": "tm_8454677",
+        "name": "Madura United FC"
+      },
+      "away_team": {
+        "id": "tm_0119227",
+        "name": "PSM Makassar"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_13069719",
+        "name": "Rakhmat Basuki"
+      },
+      "away_manager": null,
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_404118777",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-23T09:00:00.000Z",
+      "home_team": {
+        "id": "tm_3721324",
+        "name": "Bhayangkara Presisi Indonesia FC"
+      },
+      "away_team": {
+        "id": "tm_2668375",
+        "name": "PSBS Biak"
+      },
+      "score": {
+        "home": 7,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 7,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_08423081",
+        "name": "Paul Munster"
+      },
+      "away_manager": {
+        "id": "mgr_84599387",
+        "name": "Marian Mihail"
+      },
+      "odds_available": false,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_979442127",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-22T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_2866707",
+        "name": "Dewa United FC"
+      },
+      "away_team": {
+        "id": "tm_7216263",
+        "name": "Bali United FC"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_61326119",
+        "name": "Jan Olde Riekerink"
+      },
+      "away_manager": {
+        "id": "mgr_72935272",
+        "name": "Johnny Jansen"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_979442116",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-22T08:30:00.000Z",
+      "home_team": {
+        "id": "tm_420944",
+        "name": "Arema FC"
+      },
+      "away_team": {
+        "id": "tm_5782355",
+        "name": "PSIM Yogyakarta"
+      },
+      "score": {
+        "home": 3,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 3,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_7997996",
+        "name": "Marquinhos Santos"
+      },
+      "away_manager": {
+        "id": "mgr_13009934",
+        "name": "Jean-Paul van Gastel"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_747005936",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-17T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_0119227",
+        "name": "PSM Makassar"
+      },
+      "away_team": {
+        "id": "tm_7216204",
+        "name": "Persib Bandung"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": null,
+      "away_manager": {
+        "id": "mgr_72993124",
+        "name": "Igor Tolić"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_363221871",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-17T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_5782355",
+        "name": "PSIM Yogyakarta"
+      },
+      "away_team": {
+        "id": "tm_8454677",
+        "name": "Madura United FC"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_13009934",
+        "name": "Jean-Paul van Gastel"
+      },
+      "away_manager": {
+        "id": "mgr_13069719",
+        "name": "Rakhmat Basuki"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_404118766",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-17T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_8336995",
+        "name": "Persijap Jepara"
+      },
+      "away_team": {
+        "id": "tm_4654899",
+        "name": "Borneo FC Samarinda"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_96182467",
+        "name": "Mario Lemos"
+      },
+      "away_manager": {
+        "id": "mgr_29668391",
+        "name": "Fábio Lefundes"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_010993421",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-17T08:30:00.000Z",
+      "home_team": {
+        "id": "tm_7216263",
+        "name": "Bali United FC"
+      },
+      "away_team": {
+        "id": "tm_3721324",
+        "name": "Bhayangkara Presisi Indonesia FC"
+      },
+      "score": {
+        "home": 4,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 4,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_72935272",
+        "name": "Johnny Jansen"
+      },
+      "away_manager": {
+        "id": "mgr_08423081",
+        "name": "Paul Munster"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_979442180",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-16T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_8838764",
+        "name": "Malut United FC"
+      },
+      "away_team": {
+        "id": "tm_6131509",
+        "name": "Persita Tangerang"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_96197413",
+        "name": "Achmad Resal Octavian"
+      },
+      "away_manager": {
+        "id": "mgr_13006440",
+        "name": "Carlos Peña"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_191776098",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-16T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_1550550",
+        "name": "Persis Solo"
+      },
+      "away_team": {
+        "id": "tm_2866707",
+        "name": "Dewa United FC"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84598325",
+        "name": "Milomir Seslija"
+      },
+      "away_manager": {
+        "id": "mgr_61326119",
+        "name": "Jan Olde Riekerink"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_363221868",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-16T08:30:00.000Z",
+      "home_team": {
+        "id": "tm_6225442",
+        "name": "Persik Kediri"
+      },
+      "away_team": {
+        "id": "tm_4592514",
+        "name": "Persija Jakarta"
+      },
+      "score": {
+        "home": 1,
+        "away": 3,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 3
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_30848156",
+        "name": "Marcos Reina"
+      },
+      "away_manager": {
+        "id": "mgr_96117160",
+        "name": "Maurício Ferreira de Souza"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_404118700",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-15T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_2668375",
+        "name": "PSBS Biak"
+      },
+      "away_team": {
+        "id": "tm_420944",
+        "name": "Arema FC"
+      },
+      "score": {
+        "home": 2,
+        "away": 5,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 5
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84599387",
+        "name": "Marian Mihail"
+      },
+      "away_manager": {
+        "id": "mgr_7997996",
+        "name": "Marquinhos Santos"
+      },
+      "odds_available": false,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_585334286",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-15T08:30:00.000Z",
+      "home_team": {
+        "id": "tm_6131836",
+        "name": "Semen Padang FC"
+      },
+      "away_team": {
+        "id": "tm_7245027",
+        "name": "Persebaya Surabaya"
+      },
+      "score": {
+        "home": 0,
+        "away": 7,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 7
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_96123223",
+        "name": "Imran Nahumarury"
+      },
+      "away_manager": {
+        "id": "mgr_84599569",
+        "name": "Bernardo Tavares"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_191776037",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 32,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-11T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_7216263",
+        "name": "Bali United FC"
+      },
+      "away_team": {
+        "id": "tm_4654899",
+        "name": "Borneo FC Samarinda"
+      },
+      "score": {
+        "home": 2,
+        "away": 3,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 3
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_72935272",
+        "name": "Johnny Jansen"
+      },
+      "away_manager": {
+        "id": "mgr_29668391",
+        "name": "Fábio Lefundes"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_747005925",
+      "competition_id": "comp_45672",
+      "season_id": "sn_1391899",
+      "matchday": 32,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2026-05-11T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_3721324",
+        "name": "Bhayangkara Presisi Indonesia FC"
+      },
+      "away_team": {
+        "id": "tm_8454677",
+        "name": "Madura United FC"
+      },
+      "score": {
+        "home": 3,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 3,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_08423081",
+        "name": "Paul Munster"
+      },
+      "away_manager": {
+        "id": "mgr_13069719",
+        "name": "Rakhmat Basuki"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "per_page": 20,
+    "total": 306,
+    "total_pages": 16
+  }
+}

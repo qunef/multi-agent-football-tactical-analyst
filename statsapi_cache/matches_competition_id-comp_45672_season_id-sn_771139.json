@@ -1,0 +1,970 @@
+{
+  "data": [
+    {
+      "id": "mt_745416323",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 29,
+      "stage": "playoff",
+      "stage_name": "final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-05-31T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_8454677",
+        "name": "Madura United FC"
+      },
+      "away_team": {
+        "id": "tm_7216204",
+        "name": "Persib Bandung"
+      },
+      "score": {
+        "home": 1,
+        "away": 3,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 3
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_96117160",
+        "name": "Maurício Ferreira de Souza"
+      },
+      "away_manager": {
+        "id": "mgr_84552530",
+        "name": "Bojan Hodak"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_361600037",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 50,
+      "stage": "playoff",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-05-30T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_4654899",
+        "name": "Borneo FC Samarinda"
+      },
+      "away_team": {
+        "id": "tm_7216263",
+        "name": "Bali United FC"
+      },
+      "score": {
+        "home": 4,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 4,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_13009333",
+        "name": "Pieter Huistra"
+      },
+      "away_manager": {
+        "id": "mgr_57284147",
+        "name": "Stefano Cugurra"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_830327943",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 29,
+      "stage": "playoff",
+      "stage_name": "final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-05-26T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_7216204",
+        "name": "Persib Bandung"
+      },
+      "away_team": {
+        "id": "tm_8454677",
+        "name": "Madura United FC"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 3,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84552530",
+        "name": "Bojan Hodak"
+      },
+      "away_manager": {
+        "id": "mgr_96117160",
+        "name": "Maurício Ferreira de Souza"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_196948530",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 50,
+      "stage": "playoff",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-05-25T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_7216263",
+        "name": "Bali United FC"
+      },
+      "away_team": {
+        "id": "tm_4654899",
+        "name": "Borneo FC Samarinda"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_57284147",
+        "name": "Stefano Cugurra"
+      },
+      "away_manager": {
+        "id": "mgr_13009333",
+        "name": "Pieter Huistra"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_629130126",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 28,
+      "stage": "playoff",
+      "stage_name": "semi_final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-05-19T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_4654899",
+        "name": "Borneo FC Samarinda"
+      },
+      "away_team": {
+        "id": "tm_8454677",
+        "name": "Madura United FC"
+      },
+      "score": {
+        "home": 2,
+        "away": 3,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 3
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_13009333",
+        "name": "Pieter Huistra"
+      },
+      "away_manager": {
+        "id": "mgr_96117160",
+        "name": "Maurício Ferreira de Souza"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_408572502",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 28,
+      "stage": "playoff",
+      "stage_name": "semi_final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-05-18T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_7216204",
+        "name": "Persib Bandung"
+      },
+      "away_team": {
+        "id": "tm_7216263",
+        "name": "Bali United FC"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 3,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84552530",
+        "name": "Bojan Hodak"
+      },
+      "away_manager": {
+        "id": "mgr_57284147",
+        "name": "Stefano Cugurra"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_257907763",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 28,
+      "stage": "playoff",
+      "stage_name": "semi_final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-05-15T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_8454677",
+        "name": "Madura United FC"
+      },
+      "away_team": {
+        "id": "tm_4654899",
+        "name": "Borneo FC Samarinda"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_96117160",
+        "name": "Maurício Ferreira de Souza"
+      },
+      "away_manager": {
+        "id": "mgr_13009333",
+        "name": "Pieter Huistra"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_584714428",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 28,
+      "stage": "playoff",
+      "stage_name": "semi_final",
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-05-14T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_7216263",
+        "name": "Bali United FC"
+      },
+      "away_team": {
+        "id": "tm_7216204",
+        "name": "Persib Bandung"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_57284147",
+        "name": "Stefano Cugurra"
+      },
+      "away_manager": {
+        "id": "mgr_84552530",
+        "name": "Bojan Hodak"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_012942543",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-30T08:00:00.000Z",
+      "home_team": {
+        "id": "tm_0119227",
+        "name": "PSM Makassar"
+      },
+      "away_team": {
+        "id": "tm_6461098",
+        "name": "RANS Nusantara FC"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 3,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84599569",
+        "name": "Bernardo Tavares"
+      },
+      "away_manager": {
+        "id": "mgr_13054845",
+        "name": "Angel Alfredo Vera"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_195705854",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-30T08:00:00.000Z",
+      "home_team": {
+        "id": "tm_3721324",
+        "name": "Bhayangkara Presisi Indonesia FC"
+      },
+      "away_team": {
+        "id": "tm_1550550",
+        "name": "Persis Solo"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_29658233",
+        "name": "Emral Abus"
+      },
+      "away_manager": {
+        "id": "mgr_84598325",
+        "name": "Milomir Seslija"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_839659737",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-30T08:00:00.000Z",
+      "home_team": {
+        "id": "tm_6131509",
+        "name": "Persita Tangerang"
+      },
+      "away_team": {
+        "id": "tm_7216263",
+        "name": "Bali United FC"
+      },
+      "score": {
+        "home": 4,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 4,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_96120892",
+        "name": "Luis Edmundo Durán Riquelme"
+      },
+      "away_manager": {
+        "id": "mgr_57284147",
+        "name": "Stefano Cugurra"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_624534029",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-30T08:00:00.000Z",
+      "home_team": {
+        "id": "tm_2866707",
+        "name": "Dewa United FC"
+      },
+      "away_team": {
+        "id": "tm_4654899",
+        "name": "Borneo FC Samarinda"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_61326119",
+        "name": "Jan Olde Riekerink"
+      },
+      "away_manager": {
+        "id": "mgr_13009333",
+        "name": "Pieter Huistra"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_012942512",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-30T08:00:00.000Z",
+      "home_team": {
+        "id": "tm_4592514",
+        "name": "Persija Jakarta"
+      },
+      "away_team": {
+        "id": "tm_2091290",
+        "name": "PSIS Semarang"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_114094",
+        "name": "Thomas Doll"
+      },
+      "away_manager": {
+        "id": "mgr_13057438",
+        "name": "Gilbert Agius"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_250860153",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-30T08:00:00.000Z",
+      "home_team": {
+        "id": "tm_5127947",
+        "name": "PSS Sleman"
+      },
+      "away_team": {
+        "id": "tm_7216204",
+        "name": "Persib Bandung"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_57216546",
+        "name": "Risto Vidakovic Savic"
+      },
+      "away_manager": {
+        "id": "mgr_84552530",
+        "name": "Bojan Hodak"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_743093626",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-30T08:00:00.000Z",
+      "home_team": {
+        "id": "tm_8454677",
+        "name": "Madura United FC"
+      },
+      "away_team": {
+        "id": "tm_420944",
+        "name": "Arema FC"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "draw"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_96117160",
+        "name": "Maurício Ferreira de Souza"
+      },
+      "away_manager": {
+        "id": "mgr_08421900",
+        "name": "Widodo Putro"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_012942524",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-29T08:00:00.000Z",
+      "home_team": {
+        "id": "tm_8960868",
+        "name": "Persikabo 1973"
+      },
+      "away_team": {
+        "id": "tm_9616483",
+        "name": "PS Barito Putera"
+      },
+      "score": {
+        "home": 3,
+        "away": 4,
+        "final_score": null,
+        "regulation": {
+          "home": 3,
+          "away": 4
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_08415221",
+        "name": "Djadjang Nurdjaman"
+      },
+      "away_manager": {
+        "id": "mgr_61335144",
+        "name": "Rahmad Darmawan"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_978418376",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 34,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-28T08:00:00.000Z",
+      "home_team": {
+        "id": "tm_7245027",
+        "name": "Persebaya Surabaya"
+      },
+      "away_team": {
+        "id": "tm_6225442",
+        "name": "Persik Kediri"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 2,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_08423081",
+        "name": "Paul Munster"
+      },
+      "away_manager": {
+        "id": "mgr_57246153",
+        "name": "Marcelo Rospide"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_972007374",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-26T12:00:00.000Z",
+      "home_team": {
+        "id": "tm_6461098",
+        "name": "RANS Nusantara FC"
+      },
+      "away_team": {
+        "id": "tm_4592514",
+        "name": "Persija Jakarta"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "final_score": null,
+        "regulation": {
+          "home": 0,
+          "away": 1
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_13054845",
+        "name": "Angel Alfredo Vera"
+      },
+      "away_manager": {
+        "id": "mgr_114094",
+        "name": "Thomas Doll"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_257335157",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-26T08:00:00.000Z",
+      "home_team": {
+        "id": "tm_2091290",
+        "name": "PSIS Semarang"
+      },
+      "away_team": {
+        "id": "tm_8960868",
+        "name": "Persikabo 1973"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "final_score": null,
+        "regulation": {
+          "home": 3,
+          "away": 0
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "home"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_13057438",
+        "name": "Gilbert Agius"
+      },
+      "away_manager": {
+        "id": "mgr_08415221",
+        "name": "Djadjang Nurdjaman"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    },
+    {
+      "id": "mt_196449890",
+      "competition_id": "comp_45672",
+      "season_id": "sn_771139",
+      "matchday": 33,
+      "stage": "regular",
+      "stage_name": null,
+      "group_label": null,
+      "status": "finished",
+      "utc_date": "2024-04-26T08:00:00.000Z",
+      "home_team": {
+        "id": "tm_1550550",
+        "name": "Persis Solo"
+      },
+      "away_team": {
+        "id": "tm_6131509",
+        "name": "Persita Tangerang"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "final_score": null,
+        "regulation": {
+          "home": 1,
+          "away": 2
+        },
+        "after_extra_time": null,
+        "penalty_shootout": null,
+        "went_to_extra_time": false,
+        "went_to_penalties": false,
+        "winner": "away"
+      },
+      "is_neutral": null,
+      "live": null,
+      "home_manager": {
+        "id": "mgr_84598325",
+        "name": "Milomir Seslija"
+      },
+      "away_manager": {
+        "id": "mgr_96120892",
+        "name": "Luis Edmundo Durán Riquelme"
+      },
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true,
+      "shotmap_available": true,
+      "xg_quality": "full"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "per_page": 20,
+    "total": 314,
+    "total_pages": 16
+  }
+}

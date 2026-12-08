@@ -1,0 +1,1880 @@
+{
+  "data": {
+    "match_id": "mt_401944500",
+    "coverage": "full",
+    "events": [
+      {
+        "sequence": 1,
+        "minute": 1,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "period_start",
+        "team": null,
+        "player": null
+      },
+      {
+        "sequence": 2,
+        "minute": 2,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_08941198",
+          "name": "Pedro Porro",
+          "slug": "pedro-porro-pl_08941198"
+        }
+      },
+      {
+        "sequence": 3,
+        "minute": 4,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_57251936",
+          "name": "Gonzalo Montiel",
+          "slug": "gonzalo-montiel-pl_57251936"
+        }
+      },
+      {
+        "sequence": 4,
+        "minute": 5,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "shot_on_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_97243896",
+          "name": "Lamine Yamal",
+          "slug": "lamine-yamal-pl_97243896"
+        }
+      },
+      {
+        "sequence": 5,
+        "minute": 8,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_97243896",
+          "name": "Lamine Yamal",
+          "slug": "lamine-yamal-pl_97243896"
+        }
+      },
+      {
+        "sequence": 6,
+        "minute": 12,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_72551049",
+          "name": "Lisandro Martínez",
+          "slug": "lisandro-martinez-pl_72551049"
+        }
+      },
+      {
+        "sequence": 7,
+        "minute": 14,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_08984824",
+          "name": "Alexis Mac Allister",
+          "slug": "alexis-mac-allister-pl_08984824"
+        }
+      },
+      {
+        "sequence": 8,
+        "minute": 16,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_29808527",
+          "name": "Alex Baena",
+          "slug": "alex-baena-pl_29808527"
+        }
+      },
+      {
+        "sequence": 9,
+        "minute": 18,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_5837644",
+          "name": "Nicolás Tagliafico",
+          "slug": "nicolas-tagliafico-pl_5837644"
+        }
+      },
+      {
+        "sequence": 10,
+        "minute": 20,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_29605077",
+          "name": "Dani Olmo",
+          "slug": "dani-olmo-pl_29605077"
+        }
+      },
+      {
+        "sequence": 11,
+        "minute": 21,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "offside",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_96191362",
+          "name": "Mikel Oyarzabal",
+          "slug": "mikel-oyarzabal-pl_96191362"
+        }
+      },
+      {
+        "sequence": 12,
+        "minute": 22,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "offside",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_45106670",
+          "name": "Nicolás González",
+          "slug": "nicolas-gonzalez-pl_45106670"
+        }
+      },
+      {
+        "sequence": 13,
+        "minute": 23,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_7941211",
+          "name": "Rodrigo De Paul",
+          "slug": "rodrigo-de-paul-pl_7941211"
+        }
+      },
+      {
+        "sequence": 14,
+        "minute": 24,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_61981242",
+          "name": "Rodri",
+          "slug": "rodri-pl_61981242"
+        }
+      },
+      {
+        "sequence": 15,
+        "minute": 28,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_08984824",
+          "name": "Alexis Mac Allister",
+          "slug": "alexis-mac-allister-pl_08984824"
+        }
+      },
+      {
+        "sequence": 16,
+        "minute": 29,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_5837644",
+          "name": "Nicolás Tagliafico",
+          "slug": "nicolas-tagliafico-pl_5837644"
+        }
+      },
+      {
+        "sequence": 17,
+        "minute": 33,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_61981242",
+          "name": "Rodri",
+          "slug": "rodri-pl_61981242"
+        }
+      },
+      {
+        "sequence": 18,
+        "minute": 34,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_61566040",
+          "name": "Julián Alvarez",
+          "slug": "julian-alvarez-pl_61566040"
+        }
+      },
+      {
+        "sequence": 19,
+        "minute": 35,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "offside",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_72992915",
+          "name": "Marc Cucurella",
+          "slug": "marc-cucurella-pl_72992915"
+        }
+      },
+      {
+        "sequence": 20,
+        "minute": 36,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_5837644",
+          "name": "Nicolás Tagliafico",
+          "slug": "nicolas-tagliafico-pl_5837644"
+        }
+      },
+      {
+        "sequence": 21,
+        "minute": 38,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_61566040",
+          "name": "Julián Alvarez",
+          "slug": "julian-alvarez-pl_61566040"
+        }
+      },
+      {
+        "sequence": 22,
+        "minute": 39,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "shot_on_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_96191362",
+          "name": "Mikel Oyarzabal",
+          "slug": "mikel-oyarzabal-pl_96191362"
+        }
+      },
+      {
+        "sequence": 23,
+        "minute": 41,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_72551049",
+          "name": "Lisandro Martínez",
+          "slug": "lisandro-martinez-pl_72551049"
+        }
+      },
+      {
+        "sequence": 24,
+        "minute": 41,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "yellow_card",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_72551049",
+          "name": "Lisandro Martínez",
+          "slug": "lisandro-martinez-pl_72551049"
+        }
+      },
+      {
+        "sequence": 25,
+        "minute": 43,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "shot_off_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_72992915",
+          "name": "Marc Cucurella",
+          "slug": "marc-cucurella-pl_72992915"
+        }
+      },
+      {
+        "sequence": 26,
+        "minute": 44,
+        "extra_time": 0,
+        "period": "first_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_4506124",
+          "name": "Nicolás Otamendi",
+          "slug": "nicolas-otamendi-pl_4506124"
+        }
+      },
+      {
+        "sequence": 27,
+        "minute": 45,
+        "extra_time": 1,
+        "period": "first_half",
+        "type": "added_time",
+        "team": null,
+        "player": null
+      },
+      {
+        "sequence": 28,
+        "minute": 45,
+        "extra_time": 3,
+        "period": "first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_96191362",
+          "name": "Mikel Oyarzabal",
+          "slug": "mikel-oyarzabal-pl_96191362"
+        }
+      },
+      {
+        "sequence": 29,
+        "minute": 45,
+        "extra_time": 3,
+        "period": "first_half",
+        "type": "period_end",
+        "team": null,
+        "player": null
+      },
+      {
+        "sequence": 30,
+        "minute": 46,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "period_start",
+        "team": null,
+        "player": null
+      },
+      {
+        "sequence": 31,
+        "minute": 46,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_7947475",
+          "name": "Leandro Paredes",
+          "slug": "leandro-paredes-pl_7947475"
+        }
+      },
+      {
+        "sequence": 32,
+        "minute": 46,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "shot_on_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_29808527",
+          "name": "Alex Baena",
+          "slug": "alex-baena-pl_29808527"
+        }
+      },
+      {
+        "sequence": 33,
+        "minute": 48,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_0145238",
+          "name": "Aymeric Laporte",
+          "slug": "aymeric-laporte-pl_0145238"
+        }
+      },
+      {
+        "sequence": 34,
+        "minute": 50,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_29808527",
+          "name": "Alex Baena",
+          "slug": "alex-baena-pl_29808527"
+        }
+      },
+      {
+        "sequence": 35,
+        "minute": 51,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_29808527",
+          "name": "Alex Baena",
+          "slug": "alex-baena-pl_29808527"
+        }
+      },
+      {
+        "sequence": 36,
+        "minute": 52,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "yellow_card",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_7947475",
+          "name": "Leandro Paredes",
+          "slug": "leandro-paredes-pl_7947475"
+        }
+      },
+      {
+        "sequence": 37,
+        "minute": 52,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_7947475",
+          "name": "Leandro Paredes",
+          "slug": "leandro-paredes-pl_7947475"
+        }
+      },
+      {
+        "sequence": 38,
+        "minute": 54,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_08941198",
+          "name": "Pedro Porro",
+          "slug": "pedro-porro-pl_08941198"
+        }
+      },
+      {
+        "sequence": 39,
+        "minute": 54,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_29808527",
+          "name": "Alex Baena",
+          "slug": "alex-baena-pl_29808527"
+        }
+      },
+      {
+        "sequence": 40,
+        "minute": 56,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_61566040",
+          "name": "Julián Alvarez",
+          "slug": "julian-alvarez-pl_61566040"
+        }
+      },
+      {
+        "sequence": 41,
+        "minute": 56,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_57251936",
+          "name": "Gonzalo Montiel",
+          "slug": "gonzalo-montiel-pl_57251936"
+        }
+      },
+      {
+        "sequence": 42,
+        "minute": 58,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_72516122",
+          "name": "Nahuel Molina",
+          "slug": "nahuel-molina-pl_72516122"
+        }
+      },
+      {
+        "sequence": 43,
+        "minute": 60,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_7947475",
+          "name": "Leandro Paredes",
+          "slug": "leandro-paredes-pl_7947475"
+        }
+      },
+      {
+        "sequence": 44,
+        "minute": 61,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "shot_blocked",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_97243896",
+          "name": "Lamine Yamal",
+          "slug": "lamine-yamal-pl_97243896"
+        }
+      },
+      {
+        "sequence": 45,
+        "minute": 62,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_4506124",
+          "name": "Nicolás Otamendi",
+          "slug": "nicolas-otamendi-pl_4506124"
+        }
+      },
+      {
+        "sequence": 46,
+        "minute": 62,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_30446108",
+          "name": "Pedri",
+          "slug": "pedri-pl_30446108"
+        }
+      },
+      {
+        "sequence": 47,
+        "minute": 62,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_57421594",
+          "name": "Ferran Torres",
+          "slug": "ferran-torres-pl_57421594"
+        }
+      },
+      {
+        "sequence": 48,
+        "minute": 64,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_5837699",
+          "name": "Emiliano Martínez",
+          "slug": "emiliano-martinez-pl_5837699"
+        }
+      },
+      {
+        "sequence": 49,
+        "minute": 64,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "shot_on_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_29605077",
+          "name": "Dani Olmo",
+          "slug": "dani-olmo-pl_29605077"
+        }
+      },
+      {
+        "sequence": 50,
+        "minute": 65,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_7947475",
+          "name": "Leandro Paredes",
+          "slug": "leandro-paredes-pl_7947475"
+        }
+      },
+      {
+        "sequence": 51,
+        "minute": 65,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "shot_blocked",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_29605077",
+          "name": "Dani Olmo",
+          "slug": "dani-olmo-pl_29605077"
+        }
+      },
+      {
+        "sequence": 52,
+        "minute": 66,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_5837644",
+          "name": "Nicolás Tagliafico",
+          "slug": "nicolas-tagliafico-pl_5837644"
+        }
+      },
+      {
+        "sequence": 53,
+        "minute": 67,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "shot_on_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_57421594",
+          "name": "Ferran Torres",
+          "slug": "ferran-torres-pl_57421594"
+        }
+      },
+      {
+        "sequence": 54,
+        "minute": 70,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_30110052",
+          "name": "Facundo Medina",
+          "slug": "facundo-medina-pl_30110052"
+        }
+      },
+      {
+        "sequence": 55,
+        "minute": 70,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_97022077",
+          "name": "Giuliano Simeone",
+          "slug": "giuliano-simeone-pl_97022077"
+        }
+      },
+      {
+        "sequence": 56,
+        "minute": 75,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_19455144",
+          "name": "Nico Williams",
+          "slug": "nico-williams-pl_19455144"
+        }
+      },
+      {
+        "sequence": 57,
+        "minute": 75,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_13349471",
+          "name": "Mikel Merino",
+          "slug": "mikel-merino-pl_13349471"
+        }
+      },
+      {
+        "sequence": 58,
+        "minute": 76,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_7947475",
+          "name": "Leandro Paredes",
+          "slug": "leandro-paredes-pl_7947475"
+        }
+      },
+      {
+        "sequence": 59,
+        "minute": 77,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "shot_on_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_58439158",
+          "name": "Pau Cubarsí",
+          "slug": "pau-cubarsi-pl_58439158"
+        }
+      },
+      {
+        "sequence": 60,
+        "minute": 77,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "shot_on_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_30446108",
+          "name": "Pedri",
+          "slug": "pedri-pl_30446108"
+        }
+      },
+      {
+        "sequence": 61,
+        "minute": 78,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_72516122",
+          "name": "Nahuel Molina",
+          "slug": "nahuel-molina-pl_72516122"
+        }
+      },
+      {
+        "sequence": 62,
+        "minute": 80,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_5837644",
+          "name": "Nicolás Tagliafico",
+          "slug": "nicolas-tagliafico-pl_5837644"
+        }
+      },
+      {
+        "sequence": 63,
+        "minute": 81,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_97022077",
+          "name": "Giuliano Simeone",
+          "slug": "giuliano-simeone-pl_97022077"
+        }
+      },
+      {
+        "sequence": 64,
+        "minute": 81,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "shot_on_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_0145238",
+          "name": "Aymeric Laporte",
+          "slug": "aymeric-laporte-pl_0145238"
+        }
+      },
+      {
+        "sequence": 65,
+        "minute": 82,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "yellow_card",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_45277146",
+          "name": "Enzo Fernández",
+          "slug": "enzo-fernandez-pl_45277146"
+        }
+      },
+      {
+        "sequence": 66,
+        "minute": 82,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_45277146",
+          "name": "Enzo Fernández",
+          "slug": "enzo-fernandez-pl_45277146"
+        }
+      },
+      {
+        "sequence": 67,
+        "minute": 84,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_45277146",
+          "name": "Enzo Fernández",
+          "slug": "enzo-fernandez-pl_45277146"
+        }
+      },
+      {
+        "sequence": 68,
+        "minute": 87,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "shot_off_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_57421594",
+          "name": "Ferran Torres",
+          "slug": "ferran-torres-pl_57421594"
+        }
+      },
+      {
+        "sequence": 69,
+        "minute": 89,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "shot_off_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_61981242",
+          "name": "Rodri",
+          "slug": "rodri-pl_61981242"
+        }
+      },
+      {
+        "sequence": 70,
+        "minute": 90,
+        "extra_time": 0,
+        "period": "second_half",
+        "type": "added_time",
+        "team": null,
+        "player": null
+      },
+      {
+        "sequence": 71,
+        "minute": 90,
+        "extra_time": 1,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_57421594",
+          "name": "Ferran Torres",
+          "slug": "ferran-torres-pl_57421594"
+        }
+      },
+      {
+        "sequence": 72,
+        "minute": 90,
+        "extra_time": 1,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_0145238",
+          "name": "Aymeric Laporte",
+          "slug": "aymeric-laporte-pl_0145238"
+        }
+      },
+      {
+        "sequence": 73,
+        "minute": 90,
+        "extra_time": 2,
+        "period": "second_half",
+        "type": "yellow_card",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_96201104",
+          "name": "Cristian Romero",
+          "slug": "cristian-romero-pl_96201104"
+        }
+      },
+      {
+        "sequence": 74,
+        "minute": 90,
+        "extra_time": 3,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_45277146",
+          "name": "Enzo Fernández",
+          "slug": "enzo-fernandez-pl_45277146"
+        }
+      },
+      {
+        "sequence": 75,
+        "minute": 90,
+        "extra_time": 3,
+        "period": "second_half",
+        "type": "shot_on_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_19455144",
+          "name": "Nico Williams",
+          "slug": "nico-williams-pl_19455144"
+        }
+      },
+      {
+        "sequence": 76,
+        "minute": 90,
+        "extra_time": 3,
+        "period": "second_half",
+        "type": "yellow_red_card",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_45277146",
+          "name": "Enzo Fernández",
+          "slug": "enzo-fernandez-pl_45277146"
+        }
+      },
+      {
+        "sequence": 77,
+        "minute": 90,
+        "extra_time": 6,
+        "period": "second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_7947475",
+          "name": "Leandro Paredes",
+          "slug": "leandro-paredes-pl_7947475"
+        }
+      },
+      {
+        "sequence": 78,
+        "minute": 90,
+        "extra_time": 8,
+        "period": "second_half",
+        "type": "shot_on_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_97243896",
+          "name": "Lamine Yamal",
+          "slug": "lamine-yamal-pl_97243896"
+        }
+      },
+      {
+        "sequence": 79,
+        "minute": 90,
+        "extra_time": 9,
+        "period": "second_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_5837699",
+          "name": "Emiliano Martínez",
+          "slug": "emiliano-martinez-pl_5837699"
+        }
+      },
+      {
+        "sequence": 80,
+        "minute": 90,
+        "extra_time": 9,
+        "period": "second_half",
+        "type": "period_end",
+        "team": null,
+        "player": null
+      },
+      {
+        "sequence": 81,
+        "minute": 91,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "period_start",
+        "team": null,
+        "player": null
+      },
+      {
+        "sequence": 82,
+        "minute": 92,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_08941198",
+          "name": "Pedro Porro",
+          "slug": "pedro-porro-pl_08941198"
+        }
+      },
+      {
+        "sequence": 83,
+        "minute": 93,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_30446108",
+          "name": "Pedri",
+          "slug": "pedri-pl_30446108"
+        }
+      },
+      {
+        "sequence": 84,
+        "minute": 93,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "shot_on_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_19455144",
+          "name": "Nico Williams",
+          "slug": "nico-williams-pl_19455144"
+        }
+      },
+      {
+        "sequence": 85,
+        "minute": 94,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_97022077",
+          "name": "Giuliano Simeone",
+          "slug": "giuliano-simeone-pl_97022077"
+        }
+      },
+      {
+        "sequence": 86,
+        "minute": 96,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_13349471",
+          "name": "Mikel Merino",
+          "slug": "mikel-merino-pl_13349471"
+        }
+      },
+      {
+        "sequence": 87,
+        "minute": 99,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_30477667",
+          "name": "Martín Zubimendi",
+          "slug": "martin-zubimendi-pl_30477667"
+        }
+      },
+      {
+        "sequence": 88,
+        "minute": 99,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_08354048",
+          "name": "Eric García",
+          "slug": "eric-garcia-pl_08354048"
+        }
+      },
+      {
+        "sequence": 89,
+        "minute": 100,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_080525",
+          "name": "Lionel Messi",
+          "slug": "lionel-messi-pl_080525"
+        }
+      },
+      {
+        "sequence": 90,
+        "minute": 101,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "shot_off_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_97243896",
+          "name": "Lamine Yamal",
+          "slug": "lamine-yamal-pl_97243896"
+        }
+      },
+      {
+        "sequence": 91,
+        "minute": 102,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "substitution",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_72515919",
+          "name": "Marcos Senesi",
+          "slug": "marcos-senesi-pl_72515919"
+        }
+      },
+      {
+        "sequence": 92,
+        "minute": 103,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "shot_off_target",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_13349471",
+          "name": "Mikel Merino",
+          "slug": "mikel-merino-pl_13349471"
+        }
+      },
+      {
+        "sequence": 93,
+        "minute": 104,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "shot_blocked",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_19455144",
+          "name": "Nico Williams",
+          "slug": "nico-williams-pl_19455144"
+        }
+      },
+      {
+        "sequence": 94,
+        "minute": 105,
+        "extra_time": 0,
+        "period": "extra_time_first_half",
+        "type": "added_time",
+        "team": null,
+        "player": null
+      },
+      {
+        "sequence": 95,
+        "minute": 105,
+        "extra_time": 3,
+        "period": "extra_time_first_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_97022077",
+          "name": "Giuliano Simeone",
+          "slug": "giuliano-simeone-pl_97022077"
+        }
+      },
+      {
+        "sequence": 96,
+        "minute": 106,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "period_start",
+        "team": null,
+        "player": null
+      },
+      {
+        "sequence": 97,
+        "minute": 106,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "goal",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_57421594",
+          "name": "Ferran Torres",
+          "slug": "ferran-torres-pl_57421594"
+        }
+      },
+      {
+        "sequence": 98,
+        "minute": 108,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_97243896",
+          "name": "Lamine Yamal",
+          "slug": "lamine-yamal-pl_97243896"
+        }
+      },
+      {
+        "sequence": 99,
+        "minute": 111,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_08984824",
+          "name": "Alexis Mac Allister",
+          "slug": "alexis-mac-allister-pl_08984824"
+        }
+      },
+      {
+        "sequence": 100,
+        "minute": 111,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_5837644",
+          "name": "Nicolás Tagliafico",
+          "slug": "nicolas-tagliafico-pl_5837644"
+        }
+      },
+      {
+        "sequence": 101,
+        "minute": 111,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "yellow_card",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_08984824",
+          "name": "Alexis Mac Allister",
+          "slug": "alexis-mac-allister-pl_08984824"
+        }
+      },
+      {
+        "sequence": 102,
+        "minute": 113,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "offside",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_19455144",
+          "name": "Nico Williams",
+          "slug": "nico-williams-pl_19455144"
+        }
+      },
+      {
+        "sequence": 103,
+        "minute": 113,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "offside",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_57421594",
+          "name": "Ferran Torres",
+          "slug": "ferran-torres-pl_57421594"
+        }
+      },
+      {
+        "sequence": 104,
+        "minute": 114,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_19455144",
+          "name": "Nico Williams",
+          "slug": "nico-williams-pl_19455144"
+        }
+      },
+      {
+        "sequence": 105,
+        "minute": 115,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_08354048",
+          "name": "Eric García",
+          "slug": "eric-garcia-pl_08354048"
+        }
+      },
+      {
+        "sequence": 106,
+        "minute": 117,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "shot_blocked",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_080525",
+          "name": "Lionel Messi",
+          "slug": "lionel-messi-pl_080525"
+        }
+      },
+      {
+        "sequence": 107,
+        "minute": 119,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_19455144",
+          "name": "Nico Williams",
+          "slug": "nico-williams-pl_19455144"
+        }
+      },
+      {
+        "sequence": 108,
+        "minute": 120,
+        "extra_time": 0,
+        "period": "extra_time_second_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_58439158",
+          "name": "Pau Cubarsí",
+          "slug": "pau-cubarsi-pl_58439158"
+        }
+      },
+      {
+        "sequence": 109,
+        "minute": 120,
+        "extra_time": 1,
+        "period": "extra_time_second_half",
+        "type": "corner_kick",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_30477667",
+          "name": "Martín Zubimendi",
+          "slug": "martin-zubimendi-pl_30477667"
+        }
+      },
+      {
+        "sequence": 110,
+        "minute": 120,
+        "extra_time": 1,
+        "period": "extra_time_second_half",
+        "type": "added_time",
+        "team": null,
+        "player": null
+      },
+      {
+        "sequence": 111,
+        "minute": 120,
+        "extra_time": 2,
+        "period": "extra_time_second_half",
+        "type": "shot_off_target",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_97022077",
+          "name": "Giuliano Simeone",
+          "slug": "giuliano-simeone-pl_97022077"
+        }
+      },
+      {
+        "sequence": 112,
+        "minute": 120,
+        "extra_time": 3,
+        "period": "extra_time_second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_70599",
+          "name": "Argentina",
+          "slug": "argentina-tm_70599"
+        },
+        "player": {
+          "id": "pl_5837644",
+          "name": "Nicolás Tagliafico",
+          "slug": "nicolas-tagliafico-pl_5837644"
+        }
+      },
+      {
+        "sequence": 113,
+        "minute": 120,
+        "extra_time": 4,
+        "period": "extra_time_second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_08354048",
+          "name": "Eric García",
+          "slug": "eric-garcia-pl_08354048"
+        }
+      },
+      {
+        "sequence": 114,
+        "minute": 120,
+        "extra_time": 5,
+        "period": "extra_time_second_half",
+        "type": "foul",
+        "team": {
+          "id": "tm_86522",
+          "name": "Spain",
+          "slug": "spain-tm_86522"
+        },
+        "player": {
+          "id": "pl_72992915",
+          "name": "Marc Cucurella",
+          "slug": "marc-cucurella-pl_72992915"
+        }
+      },
+      {
+        "sequence": 115,
+        "minute": 120,
+        "extra_time": 5,
+        "period": "extra_time_second_half",
+        "type": "period_end",
+        "team": null,
+        "player": null
+      }
+    ]
+  },
+  "meta": {
+    "total": 115,
+    "coverage": "full",
+    "last_updated": "2026-10-14T11:55:48.884Z"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "data": [
+    {
+      "id": "comp_5432",
+      "name": "AFC Champions League Elite",
+      "country": null,
+      "country_code": null,
+      "subdivision_code": null,
+      "confederation": "UEFA",
+      "type": "tournament",
+      "has_team_stats": true,
+      "has_player_stats": true,
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true
+    },
+    {
+      "id": "comp_8973",
+      "name": "World Championship Qual. AFC",
+      "country": null,
+      "country_code": null,
+      "subdivision_code": null,
+      "confederation": "FIFA",
+      "type": "tournament",
+      "has_team_stats": true,
+      "has_player_stats": true,
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": false
+    },
+    {
+      "id": "comp_8833",
+      "name": "AFC Champions League Two",
+      "country": null,
+      "country_code": null,
+      "subdivision_code": null,
+      "confederation": "UEFA",
+      "type": "tournament",
+      "has_team_stats": true,
+      "has_player_stats": true,
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": false
+    },
+    {
+      "id": "comp_8941",
+      "name": "AFC Asian Cup Qual.",
+      "country": null,
+      "country_code": null,
+      "subdivision_code": null,
+      "confederation": "AFC",
+      "type": "tournament",
+      "has_team_stats": true,
+      "has_player_stats": true,
+      "odds_available": true,
+      "live_odds_available": false,
+      "xg_available": true
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "per_page": 20,
+    "total": 4,
+    "total_pages": 1
+  }
+}
